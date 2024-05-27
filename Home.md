@@ -16,11 +16,10 @@ Em toda nossa jornada iremos utilizar uma máquina virtual, mas após a criaçã
 
 ## Especificação do computador
 
-Processador: Intel® Core™ i5-9300H CPU @ 2.40GHz × 8<br>
-Memória ram: 8GB<br>
-Placa de vídeo: GTX 1650<br>
-Sistema operacioal: Linux Pop!_OS 22.04 LTS<br>
-Disco: SSD NVMe m.2 512GB<br>
+Processador: Intel© Core™ i3-6006U CPU @ 2.00GHz × 2<br>
+Memória ram: 16GB<br>
+Sistema operacioal: Linux Mint 21.3 Cinnamon<br>
+Disco: SSD Sata 3 480.1 GB<br>
 Placa de rede: Gigabit<br>
 
 # Instalando servidor
