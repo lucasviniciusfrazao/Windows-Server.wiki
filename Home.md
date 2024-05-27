@@ -37,7 +37,7 @@ Para baixar a `.iso` vamos para o site oficial da Microsoft que fica neste link 
 
 Agora que já temos o `.iso` vamos criar nossa maquina virtual, basta abrir o **VirtualBox** e clicar em **Novo** 
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/d53f3d10-30a5-4991-a4c7-a2a9cff7d6c5)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/1.png)
 
 Irá abrir uma janela como essa, e nela você colocará o nome da sua maquina vitual, selecionará a `.iso` e irá marca a opção **pular instalação desassistida** *(Caso não marque essa opção irá apresentar uma falha na instalação)* agora após isso é só clicar em **Próximo**
 
