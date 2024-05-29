@@ -30,7 +30,7 @@ Em toda nossa jornada iremos utilizar uma máquina virtual, mas após a criaçã
 
 Processador: Intel© Core™ i3-6006U CPU @ 2.00GHz × 2<br>
 Memória ram: 16GB<br>
-Sistema operacioal: Linux Mint 21.3 Cinnamon<br>
+Sistema operacional: Windows 10<br>
 Disco: SSD Sata 3 480.1 GB<br>
 Placa de rede: Gigabit<br>
 
