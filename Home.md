@@ -1,4 +1,16 @@
-![windows1](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/facfe533-f38c-410a-bd41-b63fbef13a0f)
+<div align="center">
+<div style="display: flex;">
+  <img height="200" src="https://noticiasconcursos.com.br/wp-content/uploads/2018/09/ifma.jpg" alt="Logo do IFMA" />
+  <table>
+    <tr><td>Instituto Federal de Educação, Ciência e Tecnologia do Maranhão</td></tr>
+    <tr><td>Curso: Ciência da Computação</td></tr>
+    <tr><td>Turma: BCC-VI</td></tr>
+    <tr><td>Disciplina: Redes de Computadores II</td></tr>
+    <tr><td>Professor: <a href="https://github.com/agenteph">Paulo Henrique S. Barbosa</a></td></tr>
+    <tr><td>Aluno: Lucas Vinícius Rodrigues Frazão</td></tr>
+  </table>
+</div>
+</div>
 
 # Introdução
 
