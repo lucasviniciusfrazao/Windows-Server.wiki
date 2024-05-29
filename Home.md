@@ -42,7 +42,7 @@ Para baixar a `.iso` vamos para o site oficial da Microsoft que fica neste link 
 
 > :warning: essa versão que vou usar é apenas de teste, sendo possivel utilizar por apenas 180 dias gratuito, caso queira implementar como servidor de produção recomenda-se comprar uma licença oficial.
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/Site-download.png)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/Download-Site.png)
 
 
 ## Criando máquina virtual 
