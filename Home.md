@@ -49,25 +49,25 @@ Para baixar a `.iso` vamos para o site oficial da Microsoft que fica neste link 
 
 Agora que já temos o `.iso` vamos criar nossa maquina virtual, basta abrir o **VirtualBox** e clicar em **Novo** 
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/1.png)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/cmv_1.png)
 
 Irá abrir uma janela como essa, e nela você colocará o nome da sua maquina vitual, selecionará a `.iso` e irá marca a opção **pular instalação desassistida** *(Caso não marque essa opção irá apresentar uma falha na instalação)* agora após isso é só clicar em **Próximo**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/9caaaa7c-286e-4773-b42e-1264b737af63)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/cmv_2.png)
 
-Agora vamos configurar o hardware da nossa maquina virtual, essa parte é muito relativa ao hardware que você tem, o recomendado é que se utilize menos da metade da capacidade do seu computador, tanto em **CPU** quanto em menmória **RAM**. Depois é só clicar em  **Próximo**
+Agora vamos configurar o hardware da nossa maquina virtual, essa parte é muito relativa ao hardware que você tem, o recomendado é que se utilize menos da metade da capacidade do seu computador, tanto em **CPU** quanto em memória **RAM**. Depois é só clicar em  **Próximo**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/a3650ea4-bef7-42f7-b215-d60a98c32266)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/cmv_3.png)
 
-Essa parte irei colocar **30GB** de disco para ser usado pela maquina vitual, e conforme o espaço que você tiver disponível pode colocar mais, porém não deixe menos que **30GB** pois pode não ser sufuciente para o sistema dependendo que for intalar. Após isso é só clicar em  **Próximo**
+Essa parte irei colocar **30GB** de disco para ser usado pela maquina vitual, e conforme o espaço que você tiver disponível pode colocar mais, porém não deixe menos que **30GB** pois pode não ser suficiente para o sistema dependendo que for instalar. Após isso é só clicar em  **Próximo**
 
-> :warning: Recomendado colocar acima de **30GB**
+> :warning: Recomendado colocar acima de **50GB**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/c1faa25c-c74f-4b4c-83fd-c356e91e580c)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/cmv_4.png)
 
 Aqui é um resumo das configurações, aperte em **Finalizar**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/ac144bdf-7167-479a-be7d-7781aa3abc66)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/cmv_4.png)
 
 ## Instalando Windows
 
