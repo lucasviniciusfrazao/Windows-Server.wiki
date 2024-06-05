@@ -49,21 +49,21 @@ Para baixar a `.iso` vamos para o site oficial da Microsoft que fica neste link 
 
 Agora que já temos o `.iso` vamos criar nossa maquina virtual, basta abrir o **VirtualBox** e clicar em **Novo** 
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/cmv_1.png)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/cmv_0.png)
 
 Irá abrir uma janela como essa, e nela você colocará o nome da sua maquina vitual, selecionará a `.iso` e irá marca a opção **pular instalação desassistida** *(Caso não marque essa opção irá apresentar uma falha na instalação)* agora após isso é só clicar em **Próximo**
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/cmv_2.png)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/cmv_1.png)
 
 Agora vamos configurar o hardware da nossa maquina virtual, essa parte é muito relativa ao hardware que você tem, o recomendado é que se utilize menos da metade da capacidade do seu computador, tanto em **CPU** quanto em memória **RAM**. Depois é só clicar em  **Próximo**
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/cmv_3.png)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/cmv_2.png)
 
 Essa parte irei colocar **30GB** de disco para ser usado pela maquina vitual, e conforme o espaço que você tiver disponível pode colocar mais, porém não deixe menos que **30GB** pois pode não ser suficiente para o sistema dependendo que for instalar. Após isso é só clicar em  **Próximo**
 
 > :warning: Recomendado colocar acima de **50GB**
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/cmv_4.png)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/main/cmv_3.png)
 
 Aqui é um resumo das configurações, aperte em **Finalizar**
 
