@@ -228,29 +228,23 @@ Clique em **Change Time Zone**
 
 Troque a zona para aonde seu servidor irá operar. no meu caso coloquei horário de Brasília e aperte **OK**
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_3.png)
-
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_4.png)
-
 Agora vamos em **Internet Time**
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_5.png)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_3.png)
 
 Agora clique em **Changes settings**  
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_6.png)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_4.png)
 
 E aqui vamos trocar o servidor do **time.windows.com** pelo **time.nist.gov** é recomendado fazer isso pois ele é operado pelo Instituto Nacional de Padrões e Tecnologia dos Estados Unidos (**NIST**) e oferece um serviço de tempo altamente preciso além de terem varios servidores espalhados pelo mundo e pela confiabilidade pois o **NIST** é uma instituição respeitada e confiável em relação a padrões de medição e tempo.
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/069e5d94-912f-46a2-81c0-a91af0855153)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_5.png)
 
 Após isso aperte **Ok**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/9d2cffe1-096d-498c-997f-3d348cfc268b)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_6.png)
 
 Aperte **Ok** novamente para fechar a janela
-
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/ce29df9f-35c7-4af4-bc58-6c382c9dc8a9)
 
 ## Configurando IP
 
