@@ -59,7 +59,7 @@ Agora vamos configurar o hardware da nossa maquina virtual, essa parte é muito 
 
 ![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/cmv_2.png)
 
-Essa parte irei colocar **30GB** de disco para ser usado pela maquina vitual, e conforme o espaço que você tiver disponível pode colocar mais, porém não deixe menos que **30GB** pois pode não ser suficiente para o sistema dependendo que for instalar. Após isso é só clicar em  **Próximo**
+Essa parte irei colocar **30GB** de disco para ser usado pela maquina vitual, e conforme o espaço que você tiver disponível pode colocar mais, porém não deixe menos que **50GB** pois pode não ser suficiente para o sistema dependendo que for instalar. Após isso é só clicar em  **Próximo**
 
 > :warning: Recomendado colocar acima de **50GB**
 
@@ -75,47 +75,47 @@ Antes de iniciamos desativar a rede durante a instalação para que a instalaç�
 
 Para isso vamos em **Configurações**.
 
-![Captura de tela de 2023-03-21 22-27-36](https://user-images.githubusercontent.com/70353348/226778223-c8cae63f-ea78-4bcf-9bee-0013e31c2b6b.png)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_11.png)
 
 Depois selecione **Rede**, na janela de rede em **Conectado a**, selecione a opção **Placa em modo bridge** (*isso fará o computador virtual pegar o ip da sua rede real, dessa forma tornando possivel conectarmos ao servidor mais tarde*) e na opção avançado desmarque a caixinha de **Cabo conectado** (*isso fará nossa instalação ser mais rápida, pois não irá baixar atualizações durante a instalação o que pode causar demora*). 
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/d1505a31-e071-4cd8-bace-e8eb2b0ec013)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_12.png)
 
 Nesse momento é só apertar na setinha verde **Iniciar** para ligar a maquina virtual.
 
-![Captura de tela de 2023-03-21 22-27-36](https://user-images.githubusercontent.com/70353348/226778223-c8cae63f-ea78-4bcf-9bee-0013e31c2b6b.png)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_13.png)
 
 Aguarde o sistema iniciar
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/16dff1ef-ffc7-408c-b4ad-bdf2b1eed065)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_1.png)
 
 Aqui você pode apertar em **Next**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/b0fac10d-88e2-46f3-922f-0ef7e51a6408)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_2.png)
 
 Clique em **Install now**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/fedfab6f-626e-45f1-a3bc-a001d2fc2554)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_3.png)
 
 Aqui vamos selecionar a versão do nosso Windows que será a **2016 Standard Evaluation (Desktop Experience)** que no caso é a segunda opção. Aperte **Next**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/87bc96cd-71df-45b8-90c8-e1a943476d79)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_4.png)
 
 Vamos aceitar os termos e apertar em **Next**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/e8a004cb-df79-4213-90f8-2054c7739332)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_5.png)
 
 Agora vamos selecionar a segunda opção, que é a instalação customizada.
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/df9e663f-4963-43d9-8253-a4baffc1c89d)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_6.png)
 
 Vamos selecionar o disco e apertar em **Next** 
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/b19a8075-6523-4edc-8654-8798c28a014c)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_7.png)
 
 Após isso vamos aguardar a instalação ser finalizada.
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/2e8f014a-2ee5-4d57-9838-90ee9d18aaac)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_8.png)
 
 Após finalizar essa etapa o sistema será reiniciado automáticamente
 
@@ -127,11 +127,11 @@ Depois de reiniciar será pedido que você crie uma senha para o servidor, e ap�
 
 > :warning: A senha necessita ter letras **maiúsculas**, **minúsculas** e **números**!
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/0ac3c16a-cc88-4250-955a-994fd4f671ed)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_9.png)
 
 Agora podemos entrar no nosso servidor, para aparecer a tela de senha basta precionar **Ctrl + Alt + Delete**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/6f8b4885-6339-4f89-bc28-16ed1adea6f2)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_10.gif)
 
 Caso você tenha o mesmo problema que eu tive que mesmo precionando as teclas não funcionava você pode usar um teclado virtual para precionar esse botões, é só ir em **Entrada** depois **Teclado** e depois em **Teclado de Tela**.
 
