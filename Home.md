@@ -238,13 +238,13 @@ Agora clique em **Changes settings**
 
 E aqui vamos trocar o servidor do **time.windows.com** pelo **time.nist.gov** é recomendado fazer isso pois ele é operado pelo Instituto Nacional de Padrões e Tecnologia dos Estados Unidos (**NIST**) e oferece um serviço de tempo altamente preciso além de terem varios servidores espalhados pelo mundo e pela confiabilidade pois o **NIST** é uma instituição respeitada e confiável em relação a padrões de medição e tempo.
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_5.png)
-
 Após isso aperte **Ok**
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_6.png)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_5.png)
 
 Aperte **Ok** novamente para fechar a janela
+
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_6.png)
 
 ## Configurando IP
 
