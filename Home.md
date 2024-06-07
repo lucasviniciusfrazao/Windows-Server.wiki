@@ -164,29 +164,25 @@ No canto superior direito temos as opções **Manager** e **Tools** onde:
 
 O **Manager** é onde podemos adicionar ou remover funções e recursos, adicionar servidores, criar grupos de servidores e gerenciar as propriedades do servidor.
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_7.png)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_8.png)
 
 O **Tools** é onde fica nossas ferramentas, ou seja, as configurações de todas as funções e recursos adicionados no servidor.
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_8.png)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_9.png)
 
 ## Atualizando
 
 Antes de tudo vamos atualizar nosso servidor, isso é extremamente importante pois deixar o windows desatualizado se torna-o vulneravel a ataques de invasores, dessa forma para atualizarmos vamos em **Windows Update**
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_9.png)
-
 Agora vamos em **Check for updates**
 
 > :warning: Caso você esteja fazendo em uma maquina virtual apenas de teste como eu, atualize somente se você estiver alocado muito espaço em disco para seu Windows caso contrário poderá encher a memoria e corromper a máquina.
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_10.png)
-
 Aguarde o tempo que for necessário para atualizar tudo, recomenda-se tirar um dia só pra deixar ele atualizando.
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/ec6528ad-d15a-43cb-a461-75ad9251e8e5)
-
 > :warning: após atualizar o servidor reinicie!
+
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_10.png)
 
 # Configurações iniciais
 
