@@ -192,53 +192,53 @@ Agora com tudo beleza vamos em **Local Server**, aqui será onde vamos fazer as 
 
 Vamos inicialmente trocar o nome do servidor, para isso vamos clicar no nome do servidor.
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/eec62fe0-6881-4928-9635-50904022fbd0)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ci_1.png)
 
 Depois clique em **Change**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/6ac74677-7fc0-43f9-bb6e-0bc6f295ef7e)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ci_2.png)
 
-Aqui você escolhe o nome do servidor, escolher um bom nome para servidor é importante pois ajuda a identifica-lo na rede, assim para uma boa escolha de nome você pode seguir essas caracteristicas, como ser **descritivo** (*Um nome que reflita a finalidade ou função do servidor*), **conciso** (*Mantenha o nome curto e objetivo*) e **consistente** (*Mantenha uma convenção de nomenclatura consistente em toda a infraestrutura*). 
+Aqui você escolhe o nome do servidor, escolher um bom nome para servidor é importante pois ajuda a identifica-lo na rede, assim para uma boa escolha de nome você pode seguir essas características, como ser **descritivo** (*Um nome que reflita a finalidade ou função do servidor*), **conciso** (*Mantenha o nome curto e objetivo*) e **consistente** (*Mantenha uma convenção de nomenclatura consistente em toda a infraestrutura*). 
 
-No meu caso escolhi **SRVIFMAELVIS01** onde **SRV** significa Servidor, **IFMAELVIS** para dizer que é um servidor do ELVIS no IFMA e **01** para dizer que é o servidor numero 1, para caso exirem mais eles seram nomeados **02**, **03**.
+No meu caso escolhi **SRVIFMALUCAS01** onde **SRV** significa Servidor, **IFMAlucas** para dizer que é um servidor do LUCAS no IFMA e **01** para dizer que é o servidor numero 1, para caso existirem mais eles serão nomeados **02**, **03**.
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/54a80cfe-9388-40ce-9b11-5b26315a8fdb)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ci_3.png)
 
 Após isso clique em **OK**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/9837d45f-9c6f-4884-a102-b8decf1e69e4)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ci_4.png)
 
 Avisa que o computador precisa ser reiniciado para aplicar a alterações, aperte **OK**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/7072051b-ad47-42de-80e1-06479beca94c)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ci_5.png)
 
 E por fim aperte em **Restart Now** para reiniciar o servidor
  
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/6623befa-025f-4bd8-8b6b-5901d78dcad1)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ci_6.png)
 
 ## Configurando hora
 
 Agora vamos acertar a hora do servidor, apesar de não parecer importânte acertar a hora do servidor ela é de muita importância, pois todos os logs do sistema ficam registrado as horas isso afeta diretamente os registros de eventos e auditoria, e caso essas horas estejam erradas o servidor pode aprensentar erros de sincronização de eventos, além seus logs estaram todos com as horas erradas dificultando a resolução do problema, para que tais problemas não ocorra vamos arrumar a hora indo em **Time Zone**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/1911bd1d-8434-4990-b328-3b6f88b55af2)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_1.png)
 
 Clique em **Change Time Zone**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/bafca343-c29f-41a5-ad88-3f68f2d72f28)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_2.png)
 
 Troque a zona para aonde seu servidor irá operar. no meu caso coloquei horário de Brasília e aperte **OK**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/1e3b252c-4e3f-4e0d-aee3-ed0f6e557577)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_3.png)
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/b502e05e-26bf-4a88-bbbb-9b8229fdfbbc)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_4.png)
 
 Agora vamos em **Internet Time**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/c1e5f446-b398-4732-a83b-0eb1020a57b8)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_5.png)
 
 Agora clique em **Changes settings**  
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/4f6528f7-3b8f-45c6-850d-eb7dccb0b04c)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/ch_6.png)
 
 E aqui vamos trocar o servidor do **time.windows.com** pelo **time.nist.gov** é recomendado fazer isso pois ele é operado pelo Instituto Nacional de Padrões e Tecnologia dos Estados Unidos (**NIST**) e oferece um serviço de tempo altamente preciso além de terem varios servidores espalhados pelo mundo e pela confiabilidade pois o **NIST** é uma instituição respeitada e confiável em relação a padrões de medição e tempo.
 
