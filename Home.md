@@ -134,55 +134,55 @@ Vá em **Entrada** depois **Teclado** e **Inserir Ctrl + Alt + Del**
 
 Após instalar nosso servidor temos essa tela inicial
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/dc483aa5-e564-4af8-8bc9-41b2598e0230)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_1.png)
 
 Agora vamos abrir o programa **Server Manager** (*que é o uma ferramenta de gerenciamento do servidor feito para facilitar a administração e o monitoramento*), caso esse programa já não tenha aberto automaticamente.
 
 > :warnig: Para abrir qual quer programa que eu mensionar você pode ir na lupa na barra inferior e logo após escrever o nome do programa.
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/31627595-3f8e-4ffb-8a62-24f35e1290d4)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_2.png)
 
 Essa é a pricipal tela que vamos usar durante toda nossa jornada onde temos no lado esquerdo temos **Dashboad**, **Local Server**, **All Servers** e o **File and Storage Services** que:
 
 - Em **Dashboad** você pode ver o status geral do seu servidor de forma resumida.
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/149672ab-9e6a-432b-a3cd-915bc5c5b66c)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_3.png)
 
 - Em **Local Server** é onde vemos varias as informações do servidor, como nome, data e hora, atualizações, firewall entre outras.
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/eec62fe0-6881-4928-9635-50904022fbd0)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_4.png)
 
-- Em **All Servers** ira mostrar todos os servidores conectados (*sim, é possível gerenciar um servidor apartir do outro*)
+- Em **All Servers** ira mostrar todos os servidores conectados (*sim, é possível gerenciar um servidor a partir do outro*)
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/9705a177-73f9-41b0-86b7-a55cf87dab79)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_5.png)
 
 - E em **File and Storage Services** é o serviço de compartilhamento de arquivo que já vem instalado no servidor, porém não é recomendado usar ele com a configuração que veio, vamos ajustar isso mais afrente. 
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/b3753a59-14e0-42fc-9f02-c2b12f73dc8a)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_6.png)
 
-No canto superior direito temos as opções **Maneger** e **Tools** onde:
+No canto superior direito temos as opções **Manager** e **Tools** onde:
 
-O **Maneger** é onde podemos adicionar ou remover funções e recursos, adicionar servidores, criar grupos de servidores e gerenciar as propriedades do servidor.
+O **Manager** é onde podemos adicionar ou remover funções e recursos, adicionar servidores, criar grupos de servidores e gerenciar as propriedades do servidor.
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/78173dc3-afbf-4b67-bc0c-f43f2c5139d7)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_7.png)
 
 O **Tools** é onde fica nossas ferramentas, ou seja, as configurações de todas as funções e recursos adicionados no servidor.
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/41532634-296e-431d-86ad-eb31beeb5e95)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_8.png)
 
 ## Atualizando
 
 Antes de tudo vamos atualizar nosso servidor, isso é extremamente importante pois deixar o windows desatualizado se torna-o vulneravel a ataques de invasores, dessa forma para atualizarmos vamos em **Windows Update**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/2db53d01-af2c-4af0-b582-20acf3033efb)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_9.png)
 
 Agora vamos em **Check for updates**
 
-> :warning: Caso você esteje fazendo em uma maquina vitual apenas de teste como eu, atualize somente se você estiver alocado muito espaço em disco para seu windows caso contrário poderar encher a memoria e corromper a máquina.
+> :warning: Caso você esteja fazendo em uma maquina virtual apenas de teste como eu, atualize somente se você estiver alocado muito espaço em disco para seu Windows caso contrário poderá encher a memoria e corromper a máquina.
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/31d82866-0bec-47af-943e-d273e56c2c0b)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/vs_10.png)
 
-Aguarde o tempo que for nessesário para atualizar tudo, recomenda-se tirar um dia só pra deixar ele atualizando.
+Aguarde o tempo que for necessário para atualizar tudo, recomenda-se tirar um dia só pra deixar ele atualizando.
 
 ![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/ec6528ad-d15a-43cb-a461-75ad9251e8e5)
 
