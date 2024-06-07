@@ -114,10 +114,6 @@ Após isso vamos aguardar a instalação ser finalizada.
 ![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_7.png)
 
 Após finalizar essa etapa o sistema será reiniciado automaticamente
-
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_8.png)
-
-
 ---
 
 Depois de reiniciar será pedido que você crie uma senha para o servidor, e após criada é só apertar em **Finish** 
@@ -126,7 +122,8 @@ Depois de reiniciar será pedido que você crie uma senha para o servidor, e ap�
 
 > :warning: A senha necessita ter letras **maiúsculas**, **minúsculas** e **números**!
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_9.png)
+
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_8.png)
 
 Vá em **Entrada** depois **Teclado** e **Inserir Ctrl + Alt + Del**
 
