@@ -97,49 +97,40 @@ Clique em **Install now**
 
 ![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_3.png)
 
-Aqui vamos selecionar a versão do nosso Windows que será a **2016 Standard Evaluation (Desktop Experience)** que no caso é a segunda opção. Aperte **Next**
+Vamos aceitar os termos e apertar em **Next**
 
 ![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_4.png)
 
-Vamos aceitar os termos e apertar em **Next**
+Agora vamos selecionar a segunda opção, que é a instalação customizada.
 
 ![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_5.png)
 
-Agora vamos selecionar a segunda opção, que é a instalação customizada.
+Vamos selecionar o disco e apertar em **Next** 
 
 ![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_6.png)
 
-Vamos selecionar o disco e apertar em **Next** 
+Após isso vamos aguardar a instalação ser finalizada.
 
 ![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_7.png)
 
-Após isso vamos aguardar a instalação ser finalizada.
+Após finalizar essa etapa o sistema será reiniciado automaticamente
 
 ![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_8.png)
 
-Após finalizar essa etapa o sistema será reiniciado automáticamente
 
 ---
 
 Depois de reiniciar será pedido que você crie uma senha para o servidor, e após criada é só apertar em **Finish** 
 
-> :warning: É altamete recomendado que você cria uma **senha forte** para o seu servidor em produção! 
+> :warning: É altamente recomendado que você cria uma **senha forte** para o seu servidor em produção! 
 
 > :warning: A senha necessita ter letras **maiúsculas**, **minúsculas** e **números**!
 
 ![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_9.png)
 
-Agora podemos entrar no nosso servidor, para aparecer a tela de senha basta precionar **Ctrl + Alt + Delete**
+Vá em **Entrada** depois **Teclado** e **Inserir Ctrl + Alt + Del**
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_10.gif)
-
-Caso você tenha o mesmo problema que eu tive que mesmo precionando as teclas não funcionava você pode usar um teclado virtual para precionar esse botões, é só ir em **Entrada** depois **Teclado** e depois em **Teclado de Tela**.
-
-![gif](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/56359612-4a4c-431f-a403-f63a2422f028)
-
-Descobri outro metodo mais fácil para contornar esse problema, é só ir em **Entrada** depois **Teclado** e **Inserir Ctrl + Alt + Del**
-
-![Gravação-de-tela-de-27-05-2023-13_28_26](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/b31072f9-7feb-484b-af41-b2fb4939b150)
+![gif](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/iw_10.gif)
 
 
 # Visão Geral
