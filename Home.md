@@ -258,10 +258,7 @@ Clique com o botão direito do mouse encima da sua placa de rede que está usand
 
 Procure por **IPV4** e depois clique em **Properties** novamente
 
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/cip_3.png)
-
-
-![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/cip_3.png)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/cip_4.png)
 
 Após isso temos nosso servidor pronto para receber as primeiras funções e recursos.
 
@@ -269,7 +266,6 @@ Após isso temos nosso servidor pronto para receber as primeiras funções e rec
 
 > :warning: Nunca desative o Windows Defender e o Windows Firewall!
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/20cdfb80-f9d4-456c-9d78-493d79f32569)
 
 # IIS e FTP
 
