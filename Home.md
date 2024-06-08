@@ -250,42 +250,20 @@ Aperte **Ok** novamente para fechar a janela
 
 Agora vamos configurar o IP para isso vamos em **Ethernet**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/5d732d3f-86e0-430b-8805-d1c3421a53e4)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/cip_1.png)
 
 Clique com o botão direito do mouse encima da sua placa de rede que está usando e depois clique em **Properties**
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/c3fbfafe-b9f2-4a4f-8b5b-1b64a7609065)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/cip_2.png)
 
 Procure por **IPV4** e depois clique em **Properties** novamente
 
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/b46bad2e-e31b-474d-8381-1e5081d22508)
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/cip_3.png)
 
-Aqui selecione a 2º opção para colocar o ip manualmente, pois não queremos que o IP do servidor mude.
 
-A configuração que fiz no meu foi a sequinte: 
+![image](https://github.com/lucasviniciusfrazao/Projeto-de-Redes-ll/blob/prints/cip_3.png)
 
-```
-
-IP address: 192.168.43.227
-Subnet mask: 255.255.255.0
-Default Geteway: 192.168.43.1
-
-Preferred DNS server: 127.0.0.1
-Alternate DNS server: 1.1.1.1
-
-```
-
-O DNS principal sendo ele mesmo é para que não tenhamos problemas futuramente e como servidor secundo coloquei o 1.1.1.1 que é o servidor DNS da Cloundflare. Após isso aperte **OK**
-
-> :warning: O IP que você colocará em seu servidor será de acordo com a sua rede, no meu caso a minha rede é a **192.168.43.0/24** com o Gateway sendo o **192.168.43.1**
-
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/8eb52c19-86a1-4490-baa8-5d2fb33869ab)
-
-Aparecerá essa janela e é só aperta em **Yes**
-
-![image](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows/assets/70353348/a334ed75-4558-43eb-a52b-6a0f7eb5256b)
-
-Após isso temos nosso servidor pronto para recerber as primeiras funções e recursos.
+Após isso temos nosso servidor pronto para receber as primeiras funções e recursos.
 
 > :warning: Sempre verifique se o Windows Defender, Windows Firewall e o IE Enhenced Security Configuration se estão ativos, além disso, verifique por novas atualizações e atualize seu servidor sempre!
 
